@@ -1,7 +1,7 @@
-# MoveInSync HR Roster Sync
+#HR Roster Sync
 
-**Backend Engineering Hiring Assessment — Case Study 5**
-**SDE Advanced Track (IIIT & NIT) — Java 21 / Spring Boot 3**
+**Backend Engineering Case Study 5**
+**SDE Advanced Track Java 21 / Spring Boot 3**
 
 ---
 
